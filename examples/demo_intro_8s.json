@@ -1,0 +1,97 @@
+{
+  "fps": 30,
+  "duration": 8.0,
+  "theme": {
+    "preset": "editorial_warm"
+  },
+  "header": {
+    "enabled": true,
+    "badge": "AI 剪口播",
+    "chapters": [
+      { "start": 0.0, "end": 2.2, "title": "全屏直击 · 全部由 AI 剪辑" },
+      { "start": 2.2, "end": 5.0, "title": "多轨剪辑台 · 自动剪掉气口" },
+      { "start": 5.0, "end": 8.0, "title": "原创字效 · 荧光擦亮 / 翻牌 / 盖章" }
+    ]
+  },
+  "presenter_crop": {
+    "top_ratio": 0.22,
+    "cx_ratio": 0.50,
+    "circle_width_ratio": 0.82,
+    "card_width_ratio": 0.96
+  },
+  "presenter": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "mode": "fullscreen",
+      "overlay_top_banner": true
+    },
+    {
+      "start": 2.2,
+      "end": 5.0,
+      "mode": "fullscreen_to_circle",
+      "morph_dur": 0.38,
+      "diameter": 258,
+      "x": 80,
+      "y": 1150,
+      "protected": [[66, 255, 1014, 1045, "深色剪辑台"]]
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "mode": "circle_bl",
+      "fade_in": false,
+      "diameter": 258,
+      "x": 80,
+      "y": 1150,
+      "protected": [[72, 265, 1008, 1060, "原创字效区"]]
+    }
+  ],
+  "scenes": [
+    {
+      "type": "intro_hook",
+      "start": 0.0,
+      "end": 2.2,
+      "headline": "这条片子 · 全是 AI 剪的",
+      "chips": ["自动剪气口", "原创动效", "AI 调音"]
+    },
+    {
+      "type": "timeline_cut",
+      "start": 2.2,
+      "end": 5.0,
+      "title": "只录一段口播，后期全丢给 AI",
+      "cut_at": 2.95,
+      "chips": ["波形防吞字", "自动对字幕", "踩点拟音"]
+    },
+    {
+      "type": "kinetic_type",
+      "start": 5.0,
+      "end": 8.0,
+      "sweep_text": "重点荧光笔一刷就亮",
+      "old_text": "手工熬夜剪",
+      "new_text": "AI 几分钟",
+      "stamp_word": "口播质感",
+      "stamp_seal": "直接拉满",
+      "sweep_at": 5.20,
+      "flip_at": 6.00,
+      "stamp_at": 6.95
+    }
+  ],
+  "subtitles": [
+    { "start": 0.05, "end": 2.18, "text": "你正在看的这条视频，全是AI剪出来的", "highlights": [{ "word": "全是AI剪出来的", "color": "gold" }] },
+    { "start": 2.25, "end": 4.95, "text": "我只对着镜头录了一段，后期全丢给它", "highlights": [{ "word": "后期全丢给它", "color": "teal" }] },
+    { "start": 5.05, "end": 7.95, "text": "荧光笔擦亮、红笔划掉翻牌、直接拍红章", "highlights": [{ "word": "荧光笔擦亮", "color": "gold" }, { "word": "翻牌", "color": "teal" }, { "word": "拍红章", "color": "coral" }] }
+  ],
+  "audio": {
+    "bgm": "01",
+    "bgm_duck_db": -21.0,
+    "sfx_cues": [
+      { "t": 0.08, "sfx": "01", "db": -14 },
+      { "t": 2.20, "sfx": "08", "db": -15 },
+      { "t": 2.95, "sfx": "09", "db": -15 },
+      { "t": 5.20, "sfx": "04", "db": -15 },
+      { "t": 6.00, "sfx": "03", "db": -15 },
+      { "t": 7.15, "sfx": "01", "db": -14 }
+    ]
+  }
+}

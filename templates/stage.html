@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+  <title>ai-koubo-clip Stage</title>
+  <link rel="stylesheet" href="./stage.css" />
+  <script src="./vendor/gsap.min.js"></script>
+</head>
+<body>
+  <div id="stage">
+    <!-- 全局清爽纸纹与等距坐标网格 -->
+    <div id="paper-bg"></div>
+
+    <!-- 顶部动态问题标题 + 分段进度线（能力 7a） -->
+    <header id="top-header" class="hidden">
+      <div class="header-row">
+        <span class="header-dot"></span>
+        <span id="header-badge" class="header-badge"></span>
+        <span id="header-title" class="header-title"></span>
+      </div>
+      <div id="progress-track" class="progress-track"></div>
+    </header>
+
+    <!-- 场景容器（由 plan.json 动态挂载） -->
+    <main id="scene-layer"></main>
+
+    <!-- 聊天气泡弹窗层（能力 7b） -->
+    <div id="bubble-layer"></div>
+  </div>
+  <script src="./motion_kit.js"></script>
+</body>
+</html>

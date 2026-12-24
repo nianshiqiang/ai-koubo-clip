@@ -1,0 +1,138 @@
+{
+  "fps": 30,
+  "duration": 15.0,
+  "theme": {
+    "bg": "#F3F6F5",
+    "accent": "#0ABAB5",
+    "accent_dark": "#078A85",
+    "accent_soft": "#C7F5F2",
+    "ink": "#141C1E",
+    "warn": "#C83E2B"
+  },
+  "header": {
+    "enabled": true,
+    "badge": "AI 剪口播",
+    "chapters": [
+      { "start": 0.0, "end": 4.5, "title": "手绘批注：红笔划掉与荧光圈画" },
+      { "start": 4.5, "end": 8.0, "title": "双卡对比：一眼看清前后差距" },
+      { "start": 8.0, "end": 11.5, "title": "扇形展开与重点放大" },
+      { "start": 11.5, "end": 15.0, "title": "0.38s 丝滑展开居中大框" }
+    ]
+  },
+  "presenter_crop": {
+    "top_ratio": 0.22,
+    "cx_ratio": 0.50,
+    "circle_width_ratio": 0.82,
+    "card_width_ratio": 0.96
+  },
+  "presenter": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "mode": "circle_tr",
+      "diameter": 268,
+      "protected": [[78, 495, 1002, 1180, "手账批注卡"]]
+    },
+    {
+      "start": 4.5,
+      "end": 8.0,
+      "mode": "circle_bl",
+      "diameter": 268,
+      "protected": [[72, 255, 1008, 920, "双卡对比"], [402, 960, 1008, 1220, "底部结论条"]]
+    },
+    {
+      "start": 8.0,
+      "end": 11.5,
+      "mode": "hidden"
+    },
+    {
+      "start": 11.5,
+      "end": 15.0,
+      "mode": "morph_to_card",
+      "morph_dur": 0.38
+    }
+  ],
+  "scenes": [
+    {
+      "type": "annotate_card",
+      "start": 0.0,
+      "end": 4.5,
+      "kicker": "口播剪辑避坑",
+      "strike_text": "手工抠气口2小时",
+      "stamp_text": "太耗时",
+      "lead_text": "现在只需要 1 步：",
+      "highlight_text": "10ms 波形自动切",
+      "strike_at": 0.7,
+      "stamp_at": 1.0,
+      "lead_at": 1.6,
+      "highlight_at": 2.1,
+      "oval_at": 2.6
+    },
+    {
+      "type": "dual_compare",
+      "start": 4.5,
+      "end": 8.0,
+      "title": "同一段口播，剪前 vs 剪后",
+      "left": { "tag": "传统手动剪", "metric": "2 小时", "desc": "逐帧切停顿、对字幕、找音效" },
+      "right": { "tag": "AI 剪口播", "metric": "几分钟", "desc": "防吞字、去尖音、动效全包" },
+      "footnote": "机械活交给 AI，精力留给内容",
+      "pulse_at": 5.8
+    },
+    {
+      "type": "fan_spread",
+      "start": 8.0,
+      "end": 11.5,
+      "title": "一段原片自动展开 5 大包装",
+      "origin_badge": "原始口播",
+      "origin_title": "1 段素颜原片",
+      "stamp": "开箱即用 · 0 剪映依赖",
+      "spread_at": 8.9,
+      "items": [
+        { "num": "01", "label": "防吞字切气口" },
+        { "num": "02", "label": "去尖音调音" },
+        { "num": "03", "label": "手绘批注" },
+        { "num": "04", "label": "安全区避让" },
+        { "num": "05", "label": "高亮字幕" }
+      ]
+    },
+    {
+      "type": "quote_stage",
+      "start": 11.5,
+      "end": 15.0,
+      "badge": "核心观点",
+      "top_title": "AI 负责机械活，人负责表达",
+      "quote": "这 8 个动作，现在全能交给 AI",
+      "quote_at": 12.1
+    }
+  ],
+  "bubbles": [
+    {
+      "start": 1.2,
+      "end": 4.1,
+      "x": 86,
+      "y": 1195,
+      "tag": "实测提醒",
+      "text": "句尾自动多留 135ms，绝不吞尾字"
+    }
+  ],
+  "subtitles": [
+    { "start": 0.1, "end": 2.4, "text": "拍2分钟口播，手动剪辑却要2小时", "highlights": [{ "word": "2分钟", "color": "teal" }, { "word": "2小时", "color": "coral" }] },
+    { "start": 2.5, "end": 4.4, "text": "用10毫秒波形谷底自动切气口", "highlights": [{ "word": "10毫秒", "color": "gold" }] },
+    { "start": 4.6, "end": 7.8, "text": "前后对比一目了然，省下最耗时的机械活", "highlights": [{ "word": "前后对比", "color": "teal" }] },
+    { "start": 8.1, "end": 11.3, "text": "一段原片自动展开手绘批注和动效包装", "highlights": [{ "word": "手绘批注", "color": "gold" }] },
+    { "start": 11.6, "end": 14.8, "text": "讲重点时平滑展开大框，不挡脸也不挡按钮", "highlights": [{ "word": "不挡脸", "color": "teal" }, { "word": "不挡按钮", "color": "gold" }] }
+  ],
+  "audio": {
+    "bgm": "01",
+    "bgm_duck_db": -21.0,
+    "music_drops": [{ "start": 11.6, "end": 14.6, "drop_db": -12.0 }],
+    "sfx_cues": [
+      { "t": 0.70, "sfx": "04", "db": -15 },
+      { "t": 1.00, "sfx": "01", "db": -14 },
+      { "t": 2.60, "sfx": "05", "db": -15 },
+      { "t": 4.55, "sfx": "09", "db": -16 },
+      { "t": 8.90, "sfx": "03", "db": -15 },
+      { "t": 11.50, "sfx": "08", "db": -16 }
+    ]
+  }
+}

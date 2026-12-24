@@ -1,0 +1,178 @@
+{
+  "fps": 30,
+  "duration": 18.0,
+  "theme": {
+    "preset": "editorial_warm"
+  },
+  "header": {
+    "enabled": true,
+    "badge": "AI 剪口播",
+    "chapters": [
+      { "start": 0.0, "end": 3.0, "title": "深色剪辑台 · 波形自动剪气口" },
+      { "start": 3.0, "end": 6.0, "title": "原创字效 · 荧光擦亮 / 翻牌 / 盖章" },
+      { "start": 6.0, "end": 9.0, "title": "效率仪表 · 耗时从 2 小时压到 15 分钟" },
+      { "start": 9.0, "end": 12.0, "title": "结构图 · 流程与层级自动连线" },
+      { "start": 12.0, "end": 15.0, "title": "声画控制台 · 拨开关聚光放大" },
+      { "start": 15.0, "end": 18.0, "title": "拉幕对比与 0.38s 居中大框" }
+    ]
+  },
+  "presenter_crop": {
+    "top_ratio": 0.22,
+    "cx_ratio": 0.50,
+    "circle_width_ratio": 0.82,
+    "card_width_ratio": 0.96
+  },
+  "presenter": [
+    {
+      "start": 0.0,
+      "end": 12.0,
+      "mode": "circle_bl",
+      "diameter": 258,
+      "x": 80,
+      "y": 1150,
+      "protected": [[66, 255, 1014, 1045, "主舞台动效区"]]
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "mode": "circle_bl",
+      "diameter": 258,
+      "x": 80,
+      "y": 875,
+      "protected": [[66, 260, 1014, 825, "深色控制台"], [370, 850, 1014, 1100, "步骤勾选卡"]]
+    },
+    {
+      "start": 15.0,
+      "end": 16.5,
+      "mode": "hidden"
+    },
+    {
+      "start": 16.5,
+      "end": 18.0,
+      "mode": "morph_to_card",
+      "morph_dur": 0.38
+    }
+  ],
+  "scenes": [
+    {
+      "type": "timeline_cut",
+      "start": 0.0,
+      "end": 3.0,
+      "title": "只录一段口播，后期全丢给 AI",
+      "cut_at": 0.72,
+      "chips": ["波形防吞字", "温厚调音", "踩点拟音"]
+    },
+    {
+      "type": "kinetic_type",
+      "start": 3.0,
+      "end": 6.0,
+      "sweep_text": "重点荧光笔一刷就亮",
+      "old_text": "手工熬夜剪",
+      "new_text": "AI 几分钟",
+      "stamp_word": "口播质感",
+      "stamp_seal": "直接拉满",
+      "sweep_at": 3.20,
+      "flip_at": 4.05,
+      "stamp_at": 4.95
+    },
+    {
+      "type": "data_chart",
+      "start": 6.0,
+      "end": 9.0,
+      "quote": "单条口播后期耗时实测",
+      "from_num": 120,
+      "to_num": 15,
+      "unit": "分钟",
+      "sub_note": "从手动 2 小时压到 AI 15 分钟",
+      "ring_pct": 87,
+      "ring_label": "时间省下",
+      "before_label": "传统手动精剪",
+      "before_val": "120 分钟",
+      "after_label": "AI 剪口播",
+      "after_val": "15 分钟 · 提效 8 倍",
+      "after_pct": 18,
+      "grow_at": 6.30
+    },
+    {
+      "type": "flow_diagram",
+      "start": 9.0,
+      "end": 12.0,
+      "flow": ["录完原片", "AI 剪辑", "直接成片"],
+      "tree_root": "一套剪口播工具",
+      "tree_children": ["波形切气口", "去尖音调音", "动效与字幕"],
+      "tree_at": 10.05
+    },
+    {
+      "type": "ui_spotlight",
+      "start": 12.0,
+      "end": 15.0,
+      "window_title": "AI 声画精修控制台",
+      "item1_title": "波形防吞字切气口",
+      "item1_sub": "句尾自动留余量 · 0 异常断档",
+      "item2_title": "温厚磁性人声精修",
+      "item2_sub": "去尖音 0.926 · 保留原声特征",
+      "item3_title": "平台安全区自动避让",
+      "item3_sub": "逐帧防挡按钮与底部文案",
+      "steps": ["波形自动收气口", "打开温厚去尖音", "聚光灯局部放大"],
+      "click_at": 12.85,
+      "zoom_at": 13.20
+    },
+    {
+      "type": "split_wipe",
+      "start": 15.0,
+      "end": 16.5,
+      "title": "一秒拉出剪前 vs 剪后",
+      "before_tag": "原片",
+      "after_tag": "成片",
+      "before_big": "素颜原片",
+      "before_desc": "停顿卡顿 · 声音发尖 · 白墙死屏",
+      "after_big": "AI 精剪版",
+      "after_desc": "防吞字 · 温厚男声 · 暖色杂志动效",
+      "wipe_at": 15.18
+    },
+    {
+      "type": "quote_stage",
+      "start": 16.5,
+      "end": 18.0,
+      "badge": "开箱即用",
+      "top_title": "画面说到哪，动效自己长出来",
+      "quote": "只管录口播，机械活全给 AI",
+      "quote_at": 16.85
+    }
+  ],
+  "bubbles": [
+    {
+      "start": 6.55,
+      "end": 8.9,
+      "x": 365,
+      "y": 1190,
+      "tag": "直观对比",
+      "text": "不用自己画表，数字进度自动走"
+    }
+  ],
+  "subtitles": [
+    { "start": 0.1, "end": 2.9, "text": "只录一段口播，深色剪辑台自动剪掉气口", "highlights": [{ "word": "自动剪掉气口", "color": "gold" }] },
+    { "start": 3.1, "end": 5.9, "text": "荧光笔擦亮、红笔划掉翻牌、关键词盖章", "highlights": [{ "word": "荧光笔擦亮", "color": "gold" }, { "word": "翻牌", "color": "teal" }, { "word": "盖章", "color": "coral" }] },
+    { "start": 6.1, "end": 8.9, "text": "单条后期从两小时压到十五分钟，省下八成多", "highlights": [{ "word": "两小时", "color": "coral" }, { "word": "十五分钟", "color": "gold" }] },
+    { "start": 9.1, "end": 11.9, "text": "讲流程和拆解，层级连线自己画出来", "highlights": [{ "word": "层级连线", "color": "teal" }] },
+    { "start": 12.1, "end": 14.9, "text": "演示操作时直接聚光灯压暗，局部放大特写", "highlights": [{ "word": "局部放大", "color": "gold" }] },
+    { "start": 15.1, "end": 16.4, "text": "原片和成片一拉直接看清反差", "highlights": [{ "word": "看清反差", "color": "teal" }] },
+    { "start": 16.6, "end": 17.9, "text": "讲重点时平滑展开居中大框", "highlights": [{ "word": "居中大框", "color": "gold" }] }
+  ],
+  "audio": {
+    "bgm": "01",
+    "bgm_duck_db": -21.0,
+    "music_drops": [{ "start": 16.5, "end": 17.9, "drop_db": -12.0 }],
+    "sfx_cues": [
+      { "t": 0.72, "sfx": "09", "db": -16 },
+      { "t": 3.20, "sfx": "04", "db": -15 },
+      { "t": 4.05, "sfx": "03", "db": -15 },
+      { "t": 5.15, "sfx": "01", "db": -14 },
+      { "t": 6.30, "sfx": "10", "db": -15 },
+      { "t": 9.15, "sfx": "02", "db": -16 },
+      { "t": 12.85, "sfx": "06", "db": -14 },
+      { "t": 15.18, "sfx": "08", "db": -16 },
+      { "t": 16.50, "sfx": "08", "db": -16 }
+    ]
+  }
+}

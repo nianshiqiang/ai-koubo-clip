@@ -1,0 +1,172 @@
+{
+  "fps": 30,
+  "duration": 18.0,
+  "theme": {
+    "bg": "#F3F6F5",
+    "accent": "#0ABAB5",
+    "accent_dark": "#078A85",
+    "accent_soft": "#C7F5F2",
+    "ink": "#141C1E",
+    "warn": "#C83E2B"
+  },
+  "header": {
+    "enabled": true,
+    "badge": "AI 剪口播",
+    "chapters": [
+      { "start": 0.0, "end": 3.0, "title": "多轨时间轴 · 自动切掉气口" },
+      { "start": 3.0, "end": 6.0, "title": "文字特效 · 打字机 / 变色 / 砸落" },
+      { "start": 6.0, "end": 9.0, "title": "数据图 · 数字滚动与增长柱" },
+      { "start": 9.0, "end": 12.0, "title": "结构图 · 流程与层级自己长出来" },
+      { "start": 12.0, "end": 15.0, "title": "演示窗口 · 鼠标点击局部放大" },
+      { "start": 15.0, "end": 18.0, "title": "分屏对比与 0.38s 居中大框" }
+    ]
+  },
+  "presenter_crop": {
+    "top_ratio": 0.22,
+    "cx_ratio": 0.50,
+    "circle_width_ratio": 0.82,
+    "card_width_ratio": 0.96
+  },
+  "presenter": [
+    {
+      "start": 0.0,
+      "end": 12.0,
+      "mode": "circle_bl",
+      "diameter": 258,
+      "x": 80,
+      "y": 1150,
+      "protected": [[68, 260, 1012, 1040, "主舞台动效区"]]
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "mode": "circle_bl",
+      "diameter": 258,
+      "x": 80,
+      "y": 875,
+      "protected": [[68, 265, 1012, 830, "软件演示窗口"], [370, 855, 1012, 1100, "步骤勾选卡"]]
+    },
+    {
+      "start": 15.0,
+      "end": 16.5,
+      "mode": "hidden"
+    },
+    {
+      "start": 16.5,
+      "end": 18.0,
+      "mode": "morph_to_card",
+      "morph_dur": 0.38
+    }
+  ],
+  "scenes": [
+    {
+      "type": "timeline_cut",
+      "start": 0.0,
+      "end": 3.0,
+      "title": "只录一段口播，剩下全交给 AI",
+      "cut_at": 0.75,
+      "chips": ["切气口防吞字", "自动对字幕", "自动配音效"]
+    },
+    {
+      "type": "kinetic_type",
+      "start": 3.0,
+      "end": 6.0,
+      "type_text": "打字机特效",
+      "color_text": "逐字变色高亮",
+      "slam_text": "整行砸下来！",
+      "type_at": 3.12,
+      "color_at": 4.05,
+      "slam_at": 4.95
+    },
+    {
+      "type": "data_chart",
+      "start": 6.0,
+      "end": 9.0,
+      "quote": "今年比去年增长了 3 倍",
+      "counter_label": "播放量实时滚动",
+      "counter_target": 12480,
+      "badge": "×3 增长",
+      "grow_at": 6.45,
+      "bars": [
+        { "label": "去年", "value": "100", "height": 110, "highlight": false },
+        { "label": "今年", "value": "300", "height": 300, "highlight": true }
+      ]
+    },
+    {
+      "type": "flow_diagram",
+      "start": 9.0,
+      "end": 12.0,
+      "flow": ["录口播", "AI 剪辑", "直接出片"],
+      "tree_root": "AI 自动剪口播",
+      "tree_children": ["波形切气口", "温厚调音", "直观动效"],
+      "tree_at": 10.1
+    },
+    {
+      "type": "ui_spotlight",
+      "start": 12.0,
+      "end": 15.0,
+      "window_title": "口播自动剪辑 · 导出面板",
+      "modal_title": "一键导出设置",
+      "cta_text": "开始导出成片",
+      "steps": ["打开工程", "选中 1080P", "点击导出自动放大"],
+      "click_at": 12.95,
+      "zoom_at": 13.25
+    },
+    {
+      "type": "split_wipe",
+      "start": 15.0,
+      "end": 16.5,
+      "title": "一秒拉出前后对比",
+      "before_tag": "原片",
+      "after_tag": "成片",
+      "before_big": "素颜原片",
+      "before_desc": "气口卡顿 · 声音偏尖 · 白墙死屏",
+      "after_big": "AI 剪完",
+      "after_desc": "防吞字 · 温厚男声 · 直观动效字幕",
+      "wipe_at": 15.18
+    },
+    {
+      "type": "quote_stage",
+      "start": 16.5,
+      "end": 18.0,
+      "badge": "开箱即用",
+      "top_title": "画面说到哪，动效自己长出来",
+      "quote": "只管录口播，机械活全给 AI",
+      "quote_at": 16.85
+    }
+  ],
+  "bubbles": [
+    {
+      "start": 6.6,
+      "end": 8.9,
+      "x": 365,
+      "y": 1190,
+      "tag": "自动选图",
+      "text": "说增长出柱图，不用自己画"
+    }
+  ],
+  "subtitles": [
+    { "start": 0.1, "end": 2.9, "text": "只录一段口播，时间轴自动切掉气口", "highlights": [{ "word": "自动切掉气口", "color": "teal" }] },
+    { "start": 3.1, "end": 5.9, "text": "打字机、逐字变色、整行砸下来", "highlights": [{ "word": "打字机", "color": "gold" }, { "word": "逐字变色", "color": "teal" }, { "word": "整行砸下来", "color": "coral" }] },
+    { "start": 6.1, "end": 8.9, "text": "数字自己滚动，说涨了三倍直接长出增长图", "highlights": [{ "word": "三倍", "color": "gold" }, { "word": "增长图", "color": "teal" }] },
+    { "start": 9.1, "end": 11.9, "text": "流程和层级关系，给个顺序自己长出来", "highlights": [{ "word": "流程", "color": "teal" }, { "word": "层级关系", "color": "gold" }] },
+    { "start": 12.1, "end": 14.9, "text": "鼠标走到哪亮到哪，重点自动局部放大", "highlights": [{ "word": "局部放大", "color": "gold" }] },
+    { "start": 15.1, "end": 16.4, "text": "原片和成片一拉直接对比", "highlights": [{ "word": "直接对比", "color": "teal" }] },
+    { "start": 16.6, "end": 17.9, "text": "讲重点时平滑展开居中大框", "highlights": [{ "word": "居中大框", "color": "gold" }] }
+  ],
+  "audio": {
+    "bgm": "01",
+    "bgm_duck_db": -21.0,
+    "music_drops": [{ "start": 16.5, "end": 17.9, "drop_db": -12.0 }],
+    "sfx_cues": [
+      { "t": 0.75, "sfx": "09", "db": -16 },
+      { "t": 3.12, "sfx": "07", "db": -15 },
+      { "t": 4.95, "sfx": "01", "db": -14 },
+      { "t": 6.45, "sfx": "10", "db": -15 },
+      { "t": 9.15, "sfx": "02", "db": -16 },
+      { "t": 12.95, "sfx": "06", "db": -14 },
+      { "t": 15.18, "sfx": "08", "db": -16 },
+      { "t": 16.50, "sfx": "08", "db": -16 }
+    ]
+  }
+}

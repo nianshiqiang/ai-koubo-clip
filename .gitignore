@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+node_modules/
+*.tmp
+_nosub_tmp.mp4
+.env
+*.log
